@@ -1,6 +1,7 @@
 # 101 · APIM VMCU 逆向：消息队列的准入控制 + 总索引建立
 
-> 固件来源提醒：镜像来自 **Transit V363 USA 2015** APIM，并非 C346 Focus。
+> 固件来源提醒：镜像自报零件号 `EE8T-14D205-AB`（VBF 头部自述程序代号 `MGM`、`ecu_address = 0x7D0`）；
+> 整车 As-Built 对照对应 **2015 款美版全顺（Transit）节点 `7D0`**（见 `340`）。早期"Transit V363 / C346 Focus"的提法已撤回。
 > 前序：`92`–`100`
 
 ---

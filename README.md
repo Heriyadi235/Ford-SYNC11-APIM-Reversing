@@ -38,7 +38,7 @@
 | PTU 协议流程 | ✅ 基本完成 | 车机请求/手机回传的报文结构、触发条件、AES-256+CMAC 加密流全部还原 |
 | AES key 来源 | ⚠ 未拿到 | 已定位 key provider 对象与注册表 DataPool，静态镜像里推导不出来（运行时资源） |
 | PTU 回灌实验 | ⚠ 复现失败 | 明文回灌被车机静默丢弃——车机期望的是 AES 密文 |
-| VMCU（S12XE）侧 | ✅ 完成 | 238 轮逆向，18 任务调度器 + CAN 诊断栈 + 105 DID + 整套权限子系统 |
+| VMCU（S12XE）侧 | ✅ 静态完成 | 341 轮 / 398 篇卷宗，18 任务调度器 + CAN 诊断栈 + 105 DID + 整套权限子系统（本 build 入口即死）；As-Built 三段配置机制打通 |
 | **让 `GetDTCs` 可调用** | ❌ 未完成 | 路线清晰，卡在「拿 key / cab 投放 / 读片」三条硬件路径上 |
 
 更细的路线评估见 [`ROADMAP.md`](ROADMAP.md)。
@@ -72,8 +72,11 @@
    （注册表 `Software\EB\DataPool\` 路径）；静态推导到此为止。
 8. **硬件侧**：确认内核算 debug 构建（OEMInitDebugSerial / KITL / 调试串口候选 UART1），
    无现成调试排针；读片（拆 NAND）与 USB 更新包投放作为下一步主路线。
-9. **VMCU 侧**：对 `EE8T-14D205-12AB`（程序代号 MGM）VMCU 应用做了 238 轮逆向，
+9. **VMCU 侧**：对 `EE8T-14D205-AB`（VBF 头部自述程序代号 `MGM`）VMCU 应用做了 341 轮逆向，
    得到一个 18 任务协作调度器 + CAN 诊断协议栈 + 105 个 DID 处理器 + 一套「完整但走不通」的权限子系统。
+10. **身份与 As-Built**：VBF 头部元数据 + 整车 As-Built 对照确认，这份 VMCU 固件对应
+    **2015 款美版全顺（Transit）节点 `7D0`**（`F188 = EE8T-14D205-AB`）；
+    As-Built 在固件里是 `DE00/DE01/DE02` 三段 RAM 镜像 + 状态魔数 8/3/2 + 完整性判定 `0x7A565F` + 缺省回退 `0x7D51D0`，不在应用镜像里。
 
 详细时间线与每一份结论文档见 [`docs/README.md`](docs/README.md)。
 
@@ -91,7 +94,7 @@ Ford-SYNC11-APIM-Reversing/
 │  ├─ README.md             文档索引与阅读顺序
 │  ├─ analysis/             9 篇核心分析（XPR / PTU / 加密 / key / 校验 / 提权）
 │  ├─ ref/                  精选的关键阶段结论（按主题编号）
-│  ├─ vmcu/                 VMCU（S12XE）侧总纲与协议层表
+│  ├─ vmcu/                 VMCU（S12XE）侧：交付说明、总纲、三档清算、子系统整合卷、身份与 As-Built
 │  ├─ next-steps.md         下一步行动建议与文档一致性修正清单
 │  └─ reproduce.md          从原始固件到分析产物的复现流程
 ├─ ghidra/
