@@ -95,3 +95,5 @@
 - **会 Ghidra**：`tools/firmware/rebuild_pe.py` 产出的 PE 直接可加载。
 
 欢迎 Issue / PR。请先确认问题不在上面「未解问题」里已被覆盖。
+
+也可以通过邮件联系维护者：`yuxi917@foxmail.com`

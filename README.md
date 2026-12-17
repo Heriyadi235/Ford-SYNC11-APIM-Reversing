@@ -126,6 +126,8 @@ Ford-SYNC11-APIM-Reversing/
 发 Issue 或 PR 都行。**请先看 [`ROADMAP.md`](ROADMAP.md) 里的「未解问题」清单**，避免重复劳动。
 下一步的具体行动建议见 [`docs/next-steps.md`](docs/next-steps.md)。
 
+也可以直接用邮件联系维护者：**yuxi917@foxmail.com**（来信请注明来意、相关文档或固件版本）。
+
 ---
 
 ## 6. 关于脱敏与样本

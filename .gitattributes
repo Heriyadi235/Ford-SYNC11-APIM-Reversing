@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# 二进制样本不做行尾转换
+*.bin binary
+*.cab binary
+*.sec binary
+*.VBF binary
+*.vbf binary
+*.zip binary
+*.gbf binary
+*.dat binary
+*.png binary
