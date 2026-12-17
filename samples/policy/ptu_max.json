@@ -1,0 +1,721 @@
+{
+ "policy_table": {
+  "module_config": {
+   "preloaded_pt": true,
+   "exchange_after_x_ignition_cycles": 100,
+   "exchange_after_x_kilometers": 1800,
+   "exchange_after_x_days": 23,
+   "timeout_after_x_seconds": 60,
+   "seconds_between_retries": [
+    1,
+    5,
+    25,
+    125,
+    625
+   ],
+   "endpoints": {
+    "0x04": {
+     "default": [
+      "http://ivsu.software.ford.com/api/getsoftwareupdates"
+     ]
+    },
+    "0x07": {
+     "default": [
+      "http://ivsu.software.ford.com/api/getsoftwareupdates"
+     ]
+    }
+   },
+   "notifications_per_minute_by_priority": {
+    "EMERGENCY": 60,
+    "VOICECOM": 60,
+    "NAVIGATION": 60,
+    "COMMUNICATION": 60,
+    "NORMAL": 60,
+    "NONE": 0
+   }
+  },
+  "functional_groupings": {
+   "Base-4": {
+    "rpcs": {
+     "AddCommand": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "AddSubMenu": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "RegisterAppInterface": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "CreateInteractionChoiceSet": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "EncodedSyncPData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "PerformAudioPassThru": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "GenericResponse": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "OnButtonEvent": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "OnDriverDistraction": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ScrollableMessage": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SetDisplayLayout": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SetMediaClockTimer": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SubscribeButton": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "UnregisterAppInterface": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     }
+    }
+   },
+   "MaxPriv-1": {
+    "rpcs": {
+     "AddCommand": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "AddSubMenu": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Alert": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ChangeRegistration": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "CreateInteractionChoiceSet": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "DeleteCommand": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "DeleteInteractionChoiceSet": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "DeleteSubMenu": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "DiagnosticMessage": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "EncodedSyncPData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "GetDTCs": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "GetVehicleData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ],
+      "OPTIONAL": {
+       "parameters": [
+        "gps",
+        "speed",
+        "rpm",
+        "fuelLevel",
+        "fuelLevel_State",
+        "instantFuelConsumption",
+        "externalTemperature",
+        "vin",
+        "prndl",
+        "tirePressure",
+        "odometer",
+        "beltStatus",
+        "bodyInformation",
+        "deviceStatus",
+        "driverBraking",
+        "wiperStatus",
+        "headLampStatus",
+        "engineTorque",
+        "accPedalPosition",
+        "steeringWheelAngle",
+        "eCallInfo",
+        "airbagStatus",
+        "emergencyEvent",
+        "clusterModeStatus",
+        "myKey"
+       ]
+      }
+     },
+     "PerformAudioPassThru": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "PerformInteraction": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ReadDID": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "RegisterAppInterface": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ResetGlobalProperties": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ScrollableMessage": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SetGlobalProperties": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SetMediaClockTimer": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Show": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Slider": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Speak": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SubscribeButton": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "UnregisterAppInterface": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "UnsubscribeButton": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "UnsubscribeVehicleData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ],
+      "OPTIONAL": {
+       "parameters": [
+        "gps",
+        "speed",
+        "rpm",
+        "fuelLevel",
+        "fuelLevel_State",
+        "instantFuelConsumption",
+        "externalTemperature",
+        "vin",
+        "prndl",
+        "tirePressure",
+        "odometer",
+        "beltStatus",
+        "bodyInformation",
+        "deviceStatus",
+        "driverBraking",
+        "wiperStatus",
+        "headLampStatus",
+        "engineTorque",
+        "accPedalPosition",
+        "steeringWheelAngle",
+        "eCallInfo",
+        "airbagStatus",
+        "emergencyEvent",
+        "clusterModeStatus",
+        "myKey"
+       ]
+      }
+     }
+    }
+   },
+   "VehicleData-1": {
+    "rpcs": {
+     "GetVehicleData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ],
+      "OPTIONAL": {
+       "parameters": [
+        "gps",
+        "speed",
+        "rpm",
+        "fuelLevel",
+        "fuelLevel_State",
+        "instantFuelConsumption",
+        "externalTemperature",
+        "vin",
+        "prndl",
+        "tirePressure",
+        "odometer",
+        "beltStatus",
+        "bodyInformation",
+        "deviceStatus",
+        "driverBraking",
+        "wiperStatus",
+        "headLampStatus",
+        "engineTorque",
+        "accPedalPosition",
+        "steeringWheelAngle",
+        "eCallInfo",
+        "airbagStatus",
+        "emergencyEvent",
+        "clusterModeStatus",
+        "myKey"
+       ]
+      }
+     },
+     "UnsubscribeVehicleData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ],
+      "OPTIONAL": {
+       "parameters": [
+        "gps",
+        "speed",
+        "rpm",
+        "fuelLevel",
+        "fuelLevel_State",
+        "instantFuelConsumption",
+        "externalTemperature",
+        "vin",
+        "prndl",
+        "tirePressure",
+        "odometer",
+        "beltStatus",
+        "bodyInformation",
+        "deviceStatus",
+        "driverBraking",
+        "wiperStatus",
+        "headLampStatus",
+        "engineTorque",
+        "accPedalPosition",
+        "steeringWheelAngle",
+        "eCallInfo",
+        "airbagStatus",
+        "emergencyEvent",
+        "clusterModeStatus",
+        "myKey"
+       ]
+      }
+     }
+    }
+   },
+   "Diagnostic-1": {
+    "rpcs": {
+     "DiagnosticMessage": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "GetDTCs": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ReadDID": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     }
+    }
+   },
+   "Location-1": {
+    "rpcs": {
+     "GetVehicleData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ],
+      "OPTIONAL": {
+       "parameters": [
+        "gps",
+        "speed"
+       ]
+      }
+     }
+    }
+   },
+   "Navigation-1": {
+    "rpcs": {
+     "Show": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Alert": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Speak": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "PerformInteraction": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "SubscribeButton": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     }
+    }
+   },
+   "Emergency-1": {
+    "rpcs": {
+     "GetVehicleData": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ],
+      "OPTIONAL": {
+       "parameters": [
+        "eCallInfo",
+        "airbagStatus",
+        "emergencyEvent",
+        "clusterModeStatus",
+        "myKey"
+       ]
+      }
+     }
+    }
+   },
+   "Notifications-1": {
+    "rpcs": {
+     "Alert": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "ScrollableMessage": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Speak": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     },
+     "Show": {
+      "hmi_levels": [
+       "BACKGROUND",
+       "FULL",
+       "LIMITED",
+       "NONE"
+      ]
+     }
+    }
+   }
+  },
+  "app_policies": {
+   "device": {
+    "keep_context": false,
+    "steal_focus": false,
+    "priority": "NONE",
+    "default_hmi": "FULL",
+    "groups": [
+     "Base-4",
+     "MaxPriv-1",
+     "VehicleData-1",
+     "Diagnostic-1",
+     "Location-1",
+     "Navigation-1",
+     "Emergency-1",
+     "Notifications-1"
+    ],
+    "OPTIONAL": {
+     "preconsented_groups": [
+      "Base-4",
+      "MaxPriv-1",
+      "VehicleData-1",
+      "Diagnostic-1",
+      "Location-1",
+      "Navigation-1",
+      "Emergency-1",
+      "Notifications-1"
+     ]
+    }
+   },
+   "default": {
+    "keep_context": false,
+    "steal_focus": false,
+    "priority": "NONE",
+    "default_hmi": "FULL",
+    "groups": [
+     "Base-4",
+     "MaxPriv-1",
+     "VehicleData-1",
+     "Diagnostic-1",
+     "Location-1",
+     "Navigation-1",
+     "Emergency-1",
+     "Notifications-1"
+    ],
+    "OPTIONAL": {
+     "preconsented_groups": [
+      "Base-4",
+      "MaxPriv-1",
+      "VehicleData-1",
+      "Diagnostic-1",
+      "Location-1",
+      "Navigation-1",
+      "Emergency-1",
+      "Notifications-1"
+     ]
+    }
+   }
+  },
+  "consumer_friendly_messages": {
+   "version": "1.0",
+   "messages": {}
+  }
+ }
+}

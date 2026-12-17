@@ -1,0 +1,28 @@
+payload probe summary
+b64_24 = HwcYAAAkuzdWNDIwNDc4AAAAZwAAAAAA  (len=32, mod4=0)
+
+=== empty-object-data ===
+  status: 500
+  body  : {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":500,"error":{"messages":["AppLinkPoliciesBaseException occurred"],"attributes":{"timestamp":1796139289}}}
+
+=== empty-array ===
+  status: 400
+  body  : {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":400,"error":{"messages":["Validation failed for object='policiesRequest'. Error count: 1"],"dataErrors":[{"name":"data","message":"Min one list of data required"}],"attributes":{"timestamp":1796139291}}}
+
+=== no-data-key ===
+  status: 400
+  body  : {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":400,"error":{"messages":["Validation failed for object='policiesRequest'. Error count: 1"],"dataErrors":[{"name":"data","message":"must not be null"}],"attributes":{"timestamp":1796139297}}}
+
+=== hdr24-b64 ===
+  status: 500
+  body  : {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":500,"error":{"messages":["AppLinkPoliciesBaseException occurred"],"attributes":{"timestamp":1796139298}}}
+
+=== zeros-9531 ===
+  status: 500
+  body  : {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":500,"error":{"messages":["AppLinkPoliciesBaseException occurred"],"attributes":{"timestamp":1796139299}}}
+
+=== two-elements ===
+  status: 400
+  body  : {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":400,"error":{"messages":["Validation failed for object='policiesRequest'. Error count: 1"],"dataErrors":[{"name":"data","message":"Min one list of data required"}],"attributes":{"timestamp":1796139300}}}
+
+GET -> 502 : b'{"fault":{"faultstring":"Received 405 Response without Allow Header","detail":{"errorcode":"protocol.http.Response405WithoutAllowHeader"}}}'

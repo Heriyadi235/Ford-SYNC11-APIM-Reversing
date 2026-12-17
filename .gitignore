@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+venv/
+.venv/
+
+# 大样本（不入库，见 samples/README.md）
+*.sec
+*.SEC
+*.VBF
+*.vbf
+*.zip
+*.7z
+*.rar
+*.exe
+*.exe.bin
+*.bin
+!samples/ptu/ptu_clean_*.bin
+*.hhb
+*.vh
+*.hv
+*.img
+*.dump
+*.dd
+
+# 工具中间产物 / 临时文件
+tmp/
+tmp_*/
+*.tmp
+*.bak
+*.log
+*.out
+*.sweep
+*_strings.txt
+*_report.txt
+derived/
+extracted/
+unpacked/
+unpacked_final/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 敏感信息（不要提交自己的设备标识）
+*.keystore
+*.jks
+local.properties
+secrets.*

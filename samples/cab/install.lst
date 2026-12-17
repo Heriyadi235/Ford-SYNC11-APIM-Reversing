@@ -1,0 +1,24 @@
+
+;+++++++++++++++++++++++++++++++++++++++++++++++!
+;                                               !
+;              USB Update Application           !
+;                                               !
+;                USB Installation               !
+;                                               !
+;          Microsoft Windows Automotive         !
+;                                               !
+;+++++++++++++++++++++++++++++++++++++++++++++++!
+
+
+
+[Windows Mobile for Automotive 5.8]
+Item1 = 8L2T-14D546-AF
+Open1 = SyncMyRide\8L2T-14D546-AF.cab
+Item2 = E1BT-14D546-EA
+Open2 = SyncMyRide\E1BT-14D546-EA.cab
+Item3 = E1BT-14D546-JB
+Open3 = SyncMyRide\E1BT-14D546-JB.cab
+Item4 = E1BT-14D546-DA
+Open4 = SyncMyRide\E1BT-14D546-DA.cab
+Item5 = E1BT-14D546-AA
+Open5 = SyncMyRide\E1BT-14D546-AA.cab

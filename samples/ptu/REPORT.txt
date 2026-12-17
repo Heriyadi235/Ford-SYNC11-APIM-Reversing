@@ -1,0 +1,60 @@
+=== ptu_1 (log line 9461) ===
+  base64 chars : 12729
+  decoded bytes: 9531
+  first 64 hex : 1F 07 18 00 00 24 BB 37 56 34 32 30 34 37 38 00 00 00 67 00 00 00 00 00 5A B2 CC B7 3A 20 DB 90 1A B1 3B 08 77 63 32 71 EB 24 55 3A 19 2F 7F E4 22 9E C3 FE B8 7C E1 AA 69 B0 08 3B F0 4F 43 B2
+  first 64 asc : .....$.7V420478...g.....Z...: ....;.wc2q.$U:./.."....|..i..;.OC.
+  zlib         no
+  raw-deflate  no
+  gzip         no
+  ascii runs >=6 : 14
+      b'7V420478'
+      b'[+GwCK'
+      b'3G[7n]'
+      b'6fVHDb'
+      b'?o8#Nb'
+      b'6gK/_m'
+      b'0PsWMf'
+      b'B6}*EM;'
+      b'G2EP82'
+      b'Uh@tse'
+      b')p8dU%lz'
+      b'qn5"lLW'
+      b'3PC%zi'
+      b'X/z;eA'
+  contains 'policy'   : False
+  contains 'data'     : False
+  contains '{'        : True
+  contains '['        : True
+  contains 'V420478'  : True
+  contains 'preloaded' : False
+
+=== ptu_2 (log line 12094) ===
+  base64 chars : 12729
+  decoded bytes: 9531
+  first 64 hex : 1F 07 19 00 00 24 BB 37 56 34 32 30 34 37 38 00 00 00 69 00 00 00 00 00 7C 7D 97 5B FE 64 58 E5 50 29 B9 27 18 DE 44 D7 BC B3 FB AE 7C 43 DF D6 F0 FC C0 EF 2D 39 DA A8 06 7C 5F 72 D7 EC FB 62
+  first 64 asc : .....$.7V420478...i.....|}.[.dX.P).'..D.....|C......-9...|_r...b
+  zlib         no
+  raw-deflate  no
+  gzip         no
+  ascii runs >=6 : 15
+      b'7V420478'
+      b'Z(?WCi'
+      b'Ak8H(/z'
+      b'V@7]mj'
+      b'2z-<Z^'
+      b'=i4dW.'
+      b')$dpbOL'
+      b'UE06e='
+      b'?Bd7V7'
+      b'u.tXj(('
+      b'\\XzJoK'
+      b'>hNi[g'
+      b'_O-I2?'
+      b'F70oED'
+      b'$Y88\\h7'
+  contains 'policy'   : False
+  contains 'data'     : False
+  contains '{'        : True
+  contains '['        : True
+  contains 'V420478'  : True
+  contains 'preloaded' : False

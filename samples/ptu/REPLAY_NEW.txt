@@ -1,0 +1,7 @@
+=== ptu_cap1_12-01_235737.651  (12-01 23:57:37.651) ===
+  base64 长度 12612, mod4=0, 非法字符 0
+  解码 9459 字节, 头: 1F 07 18 00 00 24 BB 37 56 34 32 30 34 37 38 00 00 00 0F 00 00 00 00 00
+  POST https -> 500
+     {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":500,"error":{"messages":["AppLinkPoliciesBaseException occurred"],"attributes":{"timestamp":1796140758}}}
+  POST http  -> 502
+     

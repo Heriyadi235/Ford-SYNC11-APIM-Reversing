@@ -1,0 +1,364 @@
+{
+ "module_config": {
+  "country_code": "CHN",
+  "endpoints": {
+   "0x04": "http://ivsu.software.ford.com/api/getsoftwareupdates",
+   "0x07": "https://policies.telematics.ford.com/api/policies"
+  },
+  "exchange_after_x_days": 23,
+  "exchange_after_x_ignition_cycles": 100,
+  "exchange_after_x_kilometers": 1800,
+  "full_app_id_supported": false,
+  "languages": [
+   "ZH-CN"
+  ],
+  "notifications_per_minute_by_priority": {
+   "EMERGENCY": 60,
+   "VOICECOM": 20,
+   "NAVIGATION": 15,
+   "COMMUNICATION": 6,
+   "NORMAL": 4,
+   "NONE": 0
+  },
+  "seconds_between_retries": [
+   1,
+   5,
+   25,
+   125,
+   625
+  ],
+  "timeout_after_x_seconds": 60,
+  "vehicle_make": "Ford",
+  "vehicle_model": "Focus",
+  "vehicle_year": 2015
+ },
+ "functional_groupings": {
+  "Base-4": {
+   "rpcs": {
+    "ScrollableMessage": {
+     "hmi_levels": [
+      "FULL"
+     ]
+    },
+    "OnAppInterfaceUnregistered": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "EncodedSyncPData": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "SyncPData": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "UnregisterAppInterface": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "Slider": {
+     "hmi_levels": [
+      "FULL"
+     ]
+    },
+    "OnHMIStatus": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "Speak": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "SetAppIcon": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "RegisterAppInterface": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "ResetGlobalProperties": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnPermissionsChange": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "SubscribeButton": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnEncodedSyncPData": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnAudioPassThru": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnSyncPData": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "PerformInteraction": {
+     "hmi_levels": [
+      "FULL"
+     ]
+    },
+    "PutFile": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "EndAudioPassThru": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "Alert": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "SetGlobalProperties": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "PerformAudioPassThru": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "DeleteCommand": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "ChangeRegistration": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "SetDisplayLayout": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnCommand": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "ListFiles": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "AddCommand": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "DeleteSubMenu": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "CreateInteractionChoiceSet": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnButtonEvent": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnDriverDistraction": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "Show": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "DeleteInteractionChoiceSet": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "AddSubMenu": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "SetMediaClockTimer": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "DeleteFile": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "GenericResponse": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnTBTClientState": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnLanguageChange": {
+     "hmi_levels": [
+      "NONE",
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "UnsubscribeButton": {
+     "hmi_levels": [
+      "BACKGROUND",
+      "LIMITED",
+      "FULL"
+     ]
+    },
+    "OnButtonPress": {
+     "hmi_levels": [
+      "LIMITED",
+      "FULL"
+     ]
+    }
+   }
+  }
+ },
+ "app_policies": {
+  "default": {
+   "keep_context": false,
+   "steal_focus": false,
+   "priority": "NONE",
+   "default_hmi": "NONE",
+   "groups": [
+    "Base-4"
+   ],
+   "preconsented_groups": [
+    "Base-4"
+   ]
+  },
+  "device": {
+   "keep_context": false,
+   "steal_focus": false,
+   "priority": "NONE",
+   "default_hmi": "NONE",
+   "groups": [
+    "Base-4"
+   ],
+   "preconsented_groups": [
+    "Base-4"
+   ]
+  }
+ }
+}

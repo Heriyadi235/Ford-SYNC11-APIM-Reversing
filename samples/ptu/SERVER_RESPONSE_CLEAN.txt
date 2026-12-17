@@ -1,0 +1,15 @@
+==============================================================================
+ptu_clean_1 : b64=12612 chars, body=12626 bytes
+  status: 500
+  x-application-info: name=apca-service-applinkpolicies; version=unspecified;
+  x-request-id: 24205b7d-fe3a-4948-aab7-d7afade066f3
+  body (248 bytes):
+  {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":500,"error":{"messages":["AppLinkPoliciesBaseException occurred"],"attributes":{"timestamp":1796139343}}}
+
+==============================================================================
+ptu_clean_2 : b64=12612 chars, body=12626 bytes
+  status: 500
+  x-application-info: name=apca-service-applinkpolicies; version=unspecified;
+  x-request-id: 0316a5b0-5970-4260-aa05-fd1d159ae06d
+  body (248 bytes):
+  {"type":"https://apiguide.ford.com/metadata/ford-standard-error","title":"This error is detailed using Ford's standard error format.","status":500,"error":{"messages":["AppLinkPoliciesBaseException occurred"],"attributes":{"timestamp":1796139344}}}
