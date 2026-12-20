@@ -18,7 +18,7 @@
 
 ---
 
-## docs/analysis/ — 核心分析（9 篇，结论最集中）
+## docs/analysis/ — 核心分析（16 篇，结论最集中）
 
 | 文档 | 内容 |
 |---|---|
@@ -31,6 +31,13 @@
 | [91-出厂preloaded_pt全貌与诊断RPC缺席](analysis/91-出厂preloaded_pt全貌与诊断RPC缺席.md) | 出厂预置表没有任何 appId 被授权诊断 RPC，排除「伪装 appId」捷径 |
 | [92-调用图修正与字符串引用机制](analysis/92-调用图修正与字符串引用机制.md) | 反汇编全局扫描有假阴性 bug；literal pool 存 RVA；日志字符串是死代码 |
 | [93-提权闭环方案-cab投放串起四路](analysis/93-提权闭环方案-cab投放串起四路.md) | 把 A/B/C/D 四路串成闭环；cab 投放是主先决条件（格式已打通，差台架验证） |
+| [94-NAND读片新镜像分析](analysis/94-NAND读片新镜像分析-布局IMGFS策略快照与注册表线索.md) | 读片镜像布局：IMGFS 策略表、TFAT 快照、注册表线索 |
+| [95-NAND读片-物理页与逻辑布局](analysis/95-NAND读片-物理页与逻辑布局-EKIM与VBR实证.md) | 物理页 4×(512+16) 交错 → 逻辑镜像；EKIM 注册表块与 VBR 实证 |
+| [96-NAND读片-运行时策略表全貌](analysis/96-NAND读片-运行时策略表全貌.md) | 运行时策略表 9408 B，3 个 appId → default → Base-4 |
+| [97-NAND读片-TFAT目录与PolicyTable快照文件](analysis/97-NAND读片-TFAT目录与PolicyTable快照文件.md) | TFAT 目录项、PolicyTableSnapshot / syncp_trans 文件 |
+| [98-两个NAND读片文件对比](analysis/98-两个NAND读片文件对比-TFI20与Txx00.md) | 两份读片对比，采用完整 Txx00 |
+| [99-NAND读片Bin结构交接说明](analysis/99-NAND读片Bin结构交接说明.md) | 页几何、提取公式、内容地图 |
+| [100-5.8版AppLinkCore策略表装载链路与提权途径](analysis/100-5.8版AppLinkCore策略表装载链路与提权途径.md) | 5.8 exe 策略表 loader：`\WINDOWS\PolicyTable.json` 明文 preload + 注册表值；提权只需改明文 |
 
 ## docs/ref/ — 关键阶段结论（按编号）
 
